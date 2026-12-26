@@ -1,5 +1,22 @@
 Name : Agyei Christabel Adwoa
 Student ID : 22444432
+Repository: https://github.com/Adwoa189/dcit201-assignment1-java-22444432
+
+## How to run
+Open a question's folder, then run:
+
+```
+javac *.java
+```
+
+Then run the test for that question:
+- q1-encapsulation: `java WalletTest`
+- q2-inheritance: `java VehicleTest`
+- q3-polymorphism: `java PayrollTest`
+- q4-abstraction: `java NotificationTest`
+
+## AI statement
+I used Claude, an AI tool. It guided me step by step and also explained the errors.
 ## Question 2
 '''
 Taxi.java:27: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
